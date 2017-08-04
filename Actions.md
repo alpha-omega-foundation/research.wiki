@@ -1,4 +1,4 @@
-Next meeting will be on **XX of XX 2017 at XX:XX
+Next meeting will be on **XX of XX 2017 at XX:XX**
 
 List of actions for next meeting:
 
