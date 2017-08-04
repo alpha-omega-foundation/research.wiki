@@ -1,4 +1,4 @@
-**What is the nature of Alph-Omega identity? **
+**What is the nature of Alph-Omega identity?**
 Should we exist as Charity, social enterprise, company or Community interest company? It is recommended by Declan to register this effort as Community Interest company. summarise and present https://www.gov.uk/government/organisations/office-of-the-regulator-of-community-interest-companies
 
 **How to protect Alpha-Omega**
